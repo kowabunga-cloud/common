@@ -6,7 +6,7 @@ require (
 	github.com/Masterminds/sprig v2.22.0+incompatible
 	github.com/alecthomas/kingpin/v2 v2.4.0
 	github.com/cavaliergopher/grab/v3 v3.0.1
-	github.com/coreos/go-systemd/v22 v22.7.0
+	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/kdomanski/iso9660 v0.4.0
 	github.com/lorenzosaino/go-sysctl v0.3.1
